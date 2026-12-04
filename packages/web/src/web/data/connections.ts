@@ -1,4 +1,5 @@
 export const CONNECTIONS_REVIEWED = "November 16, 2026";
+export const SORTITION_REVIEWED = "December 4, 2026";
 
 export const connections = [
   {
@@ -94,6 +95,25 @@ export const connections = [
     resources: [
       { label: "Strategy & state groups", url: "https://rankthevote.us/our-strategy/" },
       { label: "Organization & nonprofit status", url: "https://rankthevote.us/financials/" },
+    ],
+  },
+  {
+    id: "sortition-usa",
+    name: "Sortition USA",
+    focus: "Civic participation & citizens’ assemblies",
+    kind: "Member-run nonprofit · democratic lottery advocacy",
+    summary: "Giving more people a role in public decisions through democratic lotteries.",
+    overview: "Sortition USA promotes sortition, the practice of selecting people by lottery rather than by election or appointment. In a citizens’ assembly, a lottery is used to recruit a group that aims to reflect the wider community. Participants hear from experts and stakeholders, weigh options together and develop recommendations or make decisions, depending on the assembly’s mandate.",
+    activities: [
+      "Explains how democratic lotteries and citizens’ assemblies work and shares examples from the United States and abroad.",
+      "Advocates using democratic lotteries in public processes such as redistricting, budgeting and policy development.",
+      "Supports local chapters and offers members access to a forum, resources and volunteer opportunities.",
+    ],
+    startingPoint: "Start with its guide to citizens’ assemblies to see how participants are selected and how recommendations are developed. The membership page lists ways to stay informed or get involved.",
+    url: "https://sortitionusa.org/",
+    resources: [
+      { label: "How citizens’ assemblies work", url: "https://sortitionusa.org/learn" },
+      { label: "Membership & ways to get involved", url: "https://sortitionusa.org/join" },
     ],
   },
 ];
